@@ -1,0 +1,9 @@
+language: en-US
+reviews:
+  profile: chill
+  high_level_summary: true
+  path_instructions:
+    - path: "mysecond/**/*.py"
+      instructions: "Check that API keys and user data are never logged. Keep coaching logic separate from providers."
+    - path: "tests/**/*.py"
+      instructions: "Check that tests never use real API keys or a real keychain."
