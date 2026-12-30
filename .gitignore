@@ -17,3 +17,5 @@ skills_map.md
 experiments.md
 journal/
 config.toml
+.ruff_cache/
+.mypy_cache/

@@ -12,7 +12,20 @@ requires-python = ">=3.10"
 dependencies = []
 
 [project.optional-dependencies]
-dev = ["pytest"]
+dev = ["pytest", "ruff", "mypy"]
+
+[tool.ruff]
+line-length = 150
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "N", "C90"]
+
+[tool.ruff.lint.mccabe]
+max-complexity=10
+
+[tool.mypy]
+files = ["mysecond"]
+disallow_untyped_defs = true
 
 [project.scripts]
 mysecond = "mysecond.cli:main"
